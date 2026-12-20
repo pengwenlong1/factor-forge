@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>因子工坊 · 研究工作台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f8;color:#192d34;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;--line:#e3e9eb;--t:#007d70;--m:#718089}aside{position:fixed;width:205px;inset:0 auto 0 0;background:white;border-right:1px solid var(--line);padding:0 14px;display:flex;flex-direction:column;overflow:auto}strong,header,.row,button,.nav,.legend,.item{display:flex;align-items:center;gap:10px}strong{font-size:20px;letter-spacing:1px;height:77px;padding-left:10px}svg{flex:none;vertical-align:middle}small,.muted,aside label,footer{color:var(--m);font-size:12px}aside label{margin:26px 14px 9px;letter-spacing:1px}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #dbe3e5;background:white;border-radius:7px;padding:8px 13px;max-width:100%}button,select{cursor:pointer}button{justify-content:center;font-size:13px;white-space:nowrap}button:hover,.item:hover,tbody tr:hover{background:#f2f8f7;color:var(--t)}.nav{border:0;justify-content:flex-start;width:100%;padding:12px 15px;gap:14px;margin:2px 0;color:#516169;font-size:14px}.active,.nav.active{background:#e2f4ef;color:var(--t);font-weight:600}.primary{background:var(--t);color:white;border-color:var(--t)}.primary:hover{background:#00675d;color:white}.link{color:var(--t);border:none;padding:5px;background:transparent}.profile{margin-top:auto;border-top:1px solid var(--line);padding:21px 6px}.avatar,.ico{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#def4ed;color:var(--t);flex:none}.avatar{border-radius:50%;font-weight:bold}main{margin-left:205px}header{height:59px;padding:0 3%;background:white;border-bottom:1px solid var(--line);font-size:13px}article{padding:25px 3% 50px;max-width:1660px;margin:auto}.between,header{justify-content:space-between}.wrap{flex-wrap:wrap}h1,h2,h3,p{margin:0}h1{font-size:25px;letter-spacing:.5px}h2{font-size:16px}h3{font-size:15px}p{line-height:1.9;color:#51636b;margin:12px 0}.title{margin-bottom:21px}.panel,.stats{background:white;border:1px solid var(--line);border-radius:12px;margin-bottom:18px;overflow:hidden;box-shadow:0 2px 3px #1f384303}.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:19px 0}.stat{border:none;border-radius:0;justify-content:flex-start;gap:15px;text-align:left;padding:2px 10%;color:#607078}.stat+.stat{border-left:1px solid var(--line)}.stat b{font:600 27px/1.3 'Segoe UI',sans-serif;color:#192d34;display:block}.ico{height:43px;width:43px;border-radius:12px}.grid{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(300px,1fr);gap:18px}.pad{padding:20px 22px}.head{padding:17px 22px}.legend{gap:18px;font-size:12px;margin:16px 0;flex-wrap:wrap}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}.seg{background:#f2f5f6;border-radius:7px;padding:3px;gap:1px}.seg button{padding:4px 10px;border:0;background:transparent;color:#6c7983;font-size:12px}.seg .active{background:white;color:var(--t);box-shadow:0 1px 4px #1232}.item{width:100%;border:0;border-top:1px solid var(--line);border-radius:0;padding:17px 21px;text-align:left;justify-content:flex-start;white-space:normal;gap:13px}.item div{flex:1}.item small{display:block;margin-top:4px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:left;font-size:13px}th,td{padding:13px 21px;border-top:1px solid #edf0f1}th{font-weight:400;background:#f8fafb;color:#73808a;font-size:12px;padding-block:10px}td:last-child{text-align:right}tbody tr{cursor:pointer}.tag{display:inline-block;padding:3px 9px;border-radius:5px;font-size:12px;color:var(--t);background:#e7f7f1}.pending{color:#a46d16;background:#fff4db}.cover{width:29px;height:37px;border-radius:3px;background:repeating-radial-gradient(ellipse at 100% 110%,transparent 0 3px,#ffffff75 4px 4.6px),var(--c);box-shadow:inset 3px 0 #0001}code,pre{display:block;background:#f3f7f8;padding:15px;border-radius:7px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.8 Consolas,monospace;margin:15px 0}dialog{border:0;border-radius:14px;width:min(560px,94vw);padding:25px;color:inherit}dialog::backdrop{background:#112e3866}form label{display:block;margin:14px 0}form input,textarea{display:block;width:100%;margin-top:5px}textarea{height:130px}.chart{width:100%;height:209px;display:block}.check{display:block;padding:12px 0;border-bottom:1px solid var(--line)}input{accent-color:var(--t)}footer{margin-top:15px}
+@media(max-width:1080px){aside{width:166px;padding:0 8px}main{margin-left:166px}.grid{grid-template-columns:1fr}.stat{padding:4px 6%}}
+@media(max-width:760px){aside{position:static;width:100%;flex-direction:row;align-items:center;padding:8px}strong,aside label,.profile,header .muted{display:none}.nav{width:auto;padding:8px;gap:6px}.nav svg{display:none}main{margin:0}.stats{grid-template-columns:1fr 1fr;gap:12px}.stat+.stat{border:none}.grid{display:block}.pad,.head{padding:15px}.title{flex-wrap:wrap}h1{font-size:22px}.chart{height:170px}}
+</style>
+<aside></aside><main><header></header><article></article></main><dialog></dialog>
+<script>
+const $=s=>document.querySelector(s),modal=$('dialog'),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const paths=['M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z','M4 3h12l4 4v14H4z M15 3v6h5M8 12h8M8 16h6','M9 3h6M10 3v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8','M3 20V4M3 20h18M7 15l4-5 4 2 6-8','M3 7l9-4 9 4-9 4z M3 12l9 4 9-4 M3 17l9 4 9-4','M10 3a9 9 0 1 0 11 11H10z M14 2v8h8a9 9 0 0 0-8-8','M3 6a9 3 0 1 0 18 0a9 3 0 1 0-18 0M3 6v12a9 3 0 0 0 18 0V6M3 12a9 3 0 0 0 18 0','M12 4v16M4 12h16','M9 6l6 6-6 6','M5 12h14M13 6l6 6-6 6','M4 6l16 12M20 6L4 18']
+const icon=(i,n=18)=>`<svg width="${n}" height="${n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[i]}"/></svg>`
+const names=['研究工作台','论文库','因子挖掘','因子检验','因子库','组合研究','数据中心'],colors=['#008e80','#507bea','#e79a39','#9065ce','#c76170']
+const papers=[
+['投资者关注度与股票短期反转效应','行为金融','过去 20 个交易日内涨幅越大的股票，随后一周越可能出现价格回调。以过去 20 日累计收益率的相反数刻画短期反转。'],
+['低波动异象与股票横截面收益','风险特征','用最近 60 个交易日的日收益率标准差衡量波动率，取负值使低波动股票得分更高。'],
+['成交活跃度变化与未来收益预测','市场微观结构','以近 5 日平均换手率与近 20 日平均换手率的比值描述交易活跃度的变化。'],
+['基于量价相关性的选股信号研究','量价关系','计算最近 20 日收盘价和成交量的滚动相关系数，观察量价背离现象。'],
+['非流动性溢价的截面检验','流动性','将日收益率绝对值除以当日成交额，再取最近 20 日均值。']]
+const defs=[['短期反转','1 - close / lag(close, 20)'],['低波动率','-std(ret, 60)'],['换手率比值','mean(turnover, 5) / mean(turnover, 20)'],['量价相关性','corr(close, volume, 20)'],['非流动性','mean(abs(ret) / amount, 20)']]
+let db=JSON.parse(localStorage.getItem('factor-lab-01')||'null')||{papers,fs:defs.slice(0,4).map(([name,formula],id)=>({name,formula,id,quote:papers[id][2],stage:id<3?2:0,pool:'中证 500',days:5}))}
+let {fs,papers:ps}=db,page=0,range=1,chosen=[0,1],query=''
+const save=()=>localStorage.setItem('factor-lab-01',JSON.stringify(db))
+const btn=(t,a,c='')=>`<button class="${c}" onclick="${a}">${t}</button>`
+const panel=(t,c,a='')=>`<section class="panel"><div class="row between head"><h2>${t}</h2>${a}</div>${c}</section>`
+const table=(heads,rows)=>`<div class="scroll"><table><thead><tr>${heads.split('|').map(h=>'<th>'+h+'</th>').join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>${rows.length?'':'<p class="pad">暂无记录</p>'}</div>`
+const badge=(s,p=false)=>`<span class="tag ${p?'pending':''}">${s}</span>`
+const ico=(i,c)=>`<span class="ico" style="color:${c};background:${c}13">${icon(i,22)}</span>`
+const library=()=>fs.map((f,i)=>i).filter(i=>fs[i].stage===2)
+function chart(ids,combo=false){
+let count=[60,125,250][range],series=ids.map(i=>{
+let seed=39+i*871+fs[i].days,total=0
+return Array.from({length:count},(_,j)=>{seed=seed*16807%2147483647;return total+=.041-i%3*.009+(seed/2147483647-.5)*.31+Math.sin(j*.23+i)*.026})})
+if(combo)series=[series[0],series[0].map((_,j)=>series.reduce((a,b)=>a+b[j],0)/series.length)]
+let vals=series.flat(),min=Math.floor(Math.min(...vals,0)),step=Math.ceil((Math.max(...vals)-min)/4)||1
+let y=v=>178-(v-min)*40/step
+return `<div class="legend">${series.map((s,i)=>`<span><i class="dot" style="background:${colors[i%5]}"></i>${combo?(i?'等权组合':'首个因子'):esc(fs[ids[i]].name)}</span>`).join('')}</div><svg viewBox="0 0 640 210" preserveAspectRatio="none" class="chart"><defs><linearGradient id="fade" x2="0" y2="1"><stop stop-color="#00a88e" stop-opacity=".15"/><stop offset="1" stop-color="#00a88e" stop-opacity="0"/></linearGradient></defs>${[0,1,2,3,4].map(i=>`<path d="M34 ${178-i*40}H632" stroke="#dbe3e6" stroke-dasharray="4 4"/><text x="2" y="${182-i*40}" font-size="12" fill="#74848c">${min+step*i}</text>`).join('')}${series.map((s,i)=>{let d='M'+s.map((v,j)=>(34+j*598/(count-1))+','+y(v)).join(' ');return (!i?`<path d="${d}V178H34Z" fill="url(#fade)"/>`:'')+`<path d="${d}" fill="none" stroke="${colors[i%5]}" stroke-width="2.2" stroke-linejoin="round"/>`}).join('')}${[0,1,2,3,4,5].map(i=>`<text x="${49+i*113}" y="204" text-anchor="middle" font-size="12" fill="#74848c">T-${Math.round(count*(5-i)/5)}</text>`).join('')}</svg>`
+}
+const periods=()=>'<div class="row seg">'+['近3月','近半年','近1年'].map((s,i)=>btn(s,'range='+i+';render()',range===i?'active':'')).join('')+'</div>'
+function paperTable(home=false){
+return table('论文标题|研究方向|候选因子|阅读状态| ',ps.map((p,i)=>{let n=fs.filter(f=>f.id===i).length
+return `<tr onclick="read(${i})"><td><div class="row"><span class="cover" style="--c:${colors[i%5]}"></span><b>${esc(p[0])}</b></div></td><td>${esc(p[1])}</td><td>${n} 个</td><td>${n?badge('已提取'):badge('待提取',true)}</td><td>${btn('阅读 '+icon(8,14),'','link')}</td></tr>`}).reverse().slice(0,home?4:ps.length))}
+function home(){
+return '<div class="stats">'+[1,2,3,4].map((i,j)=>btn(ico(i,colors[j])+'<div>'+['收录论文','候选因子','待检验','已入库'][j]+'<b>'+[ps.length,fs.length,fs.filter(f=>!f.stage).length,library().length][j]+'</b></div>','go('+i+')','stat')).join('')+'</div><div class="grid"><section class="panel pad"><div class="row between"><h2>累计 Rank IC</h2>'+periods()+'</div>'+chart([0,1,2])+'</section>'+panel('研究待办',[
+...fs.flatMap((f,i)=>f.stage<2?[[f.stage?'复核检验结果':'检验候选因子',f.name,'test('+i+')',3]]:[]),
+...ps.flatMap((p,i)=>fs.some(f=>f.id===i)?[]:[['从论文提取因子',p[0],'read('+i+')',1]]).reverse(),
+['比较多因子组合','已入库 '+library().length+' 个因子','go(5)',5],
+['查看数据覆盖','日频行情与交易字段','go(6)',6]
+].slice(0,4).map(([t,d,a,i],j)=>btn(ico(i,colors[j])+'<div><b>'+t+'</b><small>'+esc(d)+'</small></div>'+icon(8,16),a,'item')).join(''))+'</div>'+panel('近期论文',paperTable(true),btn('全部论文 '+icon(9,16),'go(1)','link'))}
+function go(i){page=i;modal.close();render();window.scrollTo(0,0)}
+function render(){
+$('aside').innerHTML='<strong><svg width="31" height="32" viewBox="0 0 32 32"><path fill="#007d70" d="M1 10L16 2l15 8-15 8zM1 16l4-2 11 6 11-6 4 2-15 8zM1 22l4-2 11 6 11-6 4 2-15 8z"/></svg>因子工坊</strong>'+names.map((s,i)=>(['','<label>研究</label>','','','<label>资产与数据</label>','',''][i])+btn(icon(i)+s,'go('+i+')','nav '+(page===i?'active':''))).join('')+'<div class="row profile"><span class="avatar">研</span><div>个人工作区<br><small>本地保存</small></div></div>'
+$('header').innerHTML='<div class="row"><span class="muted">A 股日频研究</span>'+icon(8,14)+names[page]+'</div>'+badge('●　示例数据')
+let actions=page<2?btn(icon(7,16)+'录入论文','addPaper()','primary'):page===2?btn(icon(7,16)+'自定义因子','edit(-1)','primary'):''
+$('article').innerHTML='<div class="row between title"><h1>'+names[page]+'</h1>'+actions+'</div>'+[home,()=>panel('全部论文 · '+ps.length,paperTable()),factors,factors,factors,portfolio,data][page]()+'<footer>本地交互原型 · 内置论文与检验数据均为虚构示例，未接入真实行情或模型。</footer>'
+}
+function show(t,html){
+modal.innerHTML='<div class="row between"><h2>'+esc(t)+'</h2>'+btn(icon(10),'modal.close()','link')+'</div>'+html
+if(!modal.open)modal.showModal()
+modal.scrollTop=0
+}
+function addPaper(){
+show('录入论文',`<form onsubmit="event.preventDefault();ps.push([this.titleText.value,this.topic.value,this.bodyText.value]);save();render();read(ps.length-1)"><label>论文标题<input name="titleText" required maxlength="100"></label><label>研究方向<input name="topic" required value="量价关系"></label><label>论文原文或摘要<textarea name="bodyText" required placeholder="粘贴包含因子定义的段落"></textarea></label><button class="primary">保存并阅读</button></form>`)
+}
+function read(i){
+let p=ps[i]
+show(p[0],'<p>'+badge(p[1]===undefined?'':esc(p[1]))+'　'+(i<5?'模拟论文节选':'本地摘录')+'</p><pre id="excerpt">'+esc(p[2])+'</pre><small>可选中一段原文作为提取依据，默认引用全文。</small><p></p>'+btn(i<5?'提取候选因子（预设示例）':'手动提取候选因子','edit('+i+')','primary')+'<p>关联因子</p>'+fs.map((f,k)=>f.id===i?btn(esc(f.name)+icon(8),'test('+k+')','link'):'').join(''))
+}
+function edit(i){
+let sel=getSelection(),quote=i<0?'':sel.rangeCount&&$('#excerpt').contains(sel.getRangeAt(0).commonAncestorContainer)&&sel.toString()?sel.toString():ps[i][2],d=defs[i]||['','']
+show('新建候选因子',`<form><label>依据与假设<textarea name="quote" required>${esc(quote)}</textarea></label><label>因子名称<input name="factor" required maxlength="40" value="${d[0]}"></label><label>计算公式<textarea name="formula" required>${d[1]}</textarea></label><button class="primary">保存并配置检验</button></form>`)
+$('dialog form').onsubmit=e=>{e.preventDefault();let f=e.target;fs.push({name:f.factor.value,formula:f.formula.value,quote:f.quote.value,id:i,stage:0,pool:'中证 500',days:5});save();render();test(fs.length-1)}
+}
+function factors(){
+let rows=fs.map((f,i)=>page===4&&f.stage!==2?'':`<tr onclick="test(${i})"><td><b>${esc(f.name)}</b></td><td>${f.id<0?'自定义':esc(ps[f.id][0])}</td><td>${badge(['待检验','待复核','已入库'][f.stage],!f.stage)}</td><td>${f.stage?f.pool+' · '+f.days+'日':'—'}</td><td>${btn(f.stage?'查看报告':'配置检验','','link')}</td></tr>`).reverse().filter(Boolean)
+return panel(['','','全部候选 · 可从论文库提取','检验队列与历史报告','已入库因子'][page],table('因子名称|来源|状态|检验范围| ',rows),page===2?btn('从论文提取','go(1)','link'):page===4?btn('组合研究','go(5)','link'):'')
+}
+function test(i){
+let f=fs[i]
+show(f.name,(f.id>=0?btn('来源 · '+esc(ps[f.id][0]),'read('+f.id+')','link'):'')+'<p>'+esc(f.quote)+'</p><code>'+esc(f.formula)+'</code>'+(f.stage?badge(f.pool+' · 预测期 '+f.days+' 日')+'<p>模拟累计 Rank IC · 仅演示报告布局</p>'+chart([i])+(f.stage===1?btn('确认入库','fs['+i+'].stage=2;save();go(4)','primary'):btn('前往组合研究','go(5)','primary')):`<p>选择股票池与预测周期</p><div class="row"><select id="pool"><option>中证 500</option><option>沪深 300</option></select><select id="days">${[1,5,20].map(n=>'<option value="'+n+'" '+(n===5?'selected':'')+'>'+n+' 日</option>').join('')}</select></div><p>仅生成示例曲线，不执行公式计算。</p>`+btn('运行模拟检验','run('+i+')','primary')))
+}
+function run(i){Object.assign(fs[i],{pool:$('#pool').value,days:+$('#days').value,stage:1});save();render();test(i)}
+function portfolio(){
+return '<div class="grid">'+panel('累计 Rank IC 对比','<div class="pad">'+(chosen.length>1?chart(chosen,true)+'<small>演示算法仅对模拟曲线取均值，未重新计算组合信号的 IC。</small>':'请至少选择两个因子')+'</div>',periods())+panel('选择入库因子','<div class="pad">'+library().map(i=>`<label class="check"><input type="checkbox" ${chosen.includes(i)?'checked':''} onchange="chosen=this.checked?[...chosen,${i}]:chosen.filter(n=>n!==${i});render()"> ${esc(fs[i].name)}</label>`).join('')+'</div>')+'</div>'
+}
+function data(){return panel('日频数据字典',table('字段|定义|数据集',[['close','收盘价'],['ret','日收益率'],['volume','成交量'],['amount','成交额'],['turnover','换手率']].map(([a,b])=>'<tr><td>'+a+'</td><td>'+b+'</td><td>日行情 · 未接入</td></tr>')))}
+render()
+</script></html>
